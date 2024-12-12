@@ -105,3 +105,4 @@ apply_k8s_manifests
 # Hash 2537
 # Hash 5897
 # Hash 2304
+# Hash 9006
